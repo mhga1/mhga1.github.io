@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#071426">
+<title>Mohammed Al-Ghamdi | Digital Business Card</title>
+<style>
+:root{--bg:#050d19;--panel:#0b1b31;--panel2:#10243d;--silver:#d7e0eb;--muted:#9eafc3;--line:#29415e;--white:#f7f9fc}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 80% 0%,#18304c 0%,transparent 42%),linear-gradient(145deg,#050d19,#081629 58%,#030914);color:var(--white);font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;display:flex;align-items:center;justify-content:center;padding:24px}
+.card{width:min(100%,510px);background:linear-gradient(155deg,rgba(17,38,63,.97),rgba(6,17,32,.98));border:1px solid #304864;border-radius:26px;overflow:hidden;box-shadow:0 24px 70px #0008;position:relative}
+.card:before{content:"";position:absolute;width:260px;height:260px;border:1px solid #b9c9dc12;transform:rotate(45deg);right:-145px;top:190px;pointer-events:none}
+.top{padding:30px 28px 25px;background:linear-gradient(115deg,#0b1c31,#142b46);border-bottom:1px solid var(--line)}
+.brand{font-size:12px;letter-spacing:3px;color:#b9c9dc;font-weight:700;margin-bottom:25px}
+.brand span{color:#fff}
+.monogram{width:58px;height:58px;border:1px solid #8097b2;border-radius:17px;display:grid;place-items:center;color:#e7edf5;font-size:23px;font-weight:600;letter-spacing:1px;margin-bottom:20px;background:#ffffff08}
+h1{font-size:clamp(25px,6vw,34px);line-height:1.13;margin:0 0 9px;font-weight:650;letter-spacing:-.7px}
+.role{color:#c2cfdd;font-size:16px;letter-spacing:.2px}
+.company{margin-top:17px;color:#9fb2c8;font-size:12px;letter-spacing:1.8px;text-transform:uppercase}
+.body{padding:25px 28px 27px}
+.section{font-size:10px;letter-spacing:2.4px;color:#8198b2;font-weight:700;margin:0 0 15px}
+.info{display:flex;align-items:center;gap:14px;padding:13px 0;border-bottom:1px solid #263b54}
+.info:last-of-type{border-bottom:0}
+.ico{width:38px;height:38px;border:1px solid #314b68;border-radius:12px;display:grid;place-items:center;color:#d7e0eb;flex:0 0 38px}
+.ico svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.meta{min-width:0}
+.label{font-size:10px;color:#8297ae;letter-spacing:1.5px;text-transform:uppercase;margin-bottom:4px}
+.value{font-size:14px;color:#edf2f8;overflow-wrap:anywhere}
+.actions{display:grid;grid-template-columns:1fr 1fr;gap:11px;margin-top:24px}
+a.btn,button.btn{appearance:none;text-decoration:none;border:1px solid #526b87;border-radius:13px;padding:14px 12px;text-align:center;font-size:13px;font-weight:650;cursor:pointer;display:block}
+.primary{background:#dce5ef;color:#091729;border-color:#dce5ef!important}
+.secondary{background:#ffffff08;color:#e5edf6}
+.footer{padding:16px 28px 20px;border-top:1px solid #263b54;text-align:center;color:#7389a2;font-size:9px;letter-spacing:2.3px}
+@media(max-width:380px){body{padding:12px}.top,.body{padding-left:21px;padding-right:21px}.actions{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<main class="card">
+  <header class="top">
+    <div class="monogram">MH</div>
+    <h1 style="white-space:nowrap;font-size:clamp(20px,7vw,32px)">Mohammed Al-Ghamdi</h1>
+    <div class="role">HR Specialist</div>
+    <div class="company">Jeddah, Saudi Arabia</div>
+  </header>
+  <section class="body">
+    <div class="section">CONTACT INFORMATION</div>
+    <div class="info">
+      <div class="ico"><svg viewBox="0 0 24 24"><path d="M21 16.5v3a2 2 0 0 1-2.2 2A19.8 19.8 0 0 1 10.2 18a19.4 19.4 0 0 1-6-6A19.8 19.8 0 0 1 1.9 3.2 2 2 0 0 1 3.9 1h3a2 2 0 0 1 2 1.7l.5 2.8a2 2 0 0 1-.6 1.8L7 9.1a16 16 0 0 0 6 6l1.8-1.8a2 2 0 0 1 1.8-.6l2.8.5a2 2 0 0 1 1.6 2z"/></svg></div>
+      <div class="meta"><div class="label">Mobile</div><div class="value">0505780219</div></div>
+    </div>
+    <div class="info">
+      <div class="ico"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 7L2 7"/></svg></div>
+      <div class="meta"><div class="label">Email</div><div class="value">M.alghamdi@namttech.com</div></div>
+    </div>
+    <div class="info">
+      <div class="ico"><svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></div>
+      <div class="meta"><div class="label">LinkedIn</div><div class="value">Mohammed Al-Ghamdi</div></div>
+    </div>
+    <div class="actions">
+      <button class="btn primary" onclick="saveContact()">Save Contact</button>
+      <a class="btn secondary" href="https://www.linkedin.com/in/mohammed-alghamdi-a69250379?utm_source=share_via&amp;utm_content=profile&amp;utm_medium=member_ios" target="_blank" rel="noopener">View LinkedIn ↗</a>
+      <a class="btn secondary" href="https://wa.me/966505780219?text=Hi%20Mohammed%2C%20nice%20to%20meet%20you." target="_blank" rel="noopener">WhatsApp</a>
+      <a class="btn secondary" href="tel:+966505780219">Call Me</a>
+      <a class="btn secondary" href="mailto:M.alghamdi@namttech.com">Send Email</a>
+    </div>
+  </section>
+  <footer class="footer">CONNECT · COLLABORATE · INNOVATE</footer>
+</main>
+<script>
+function saveContact(){
+ const vcard = [
+ 'BEGIN:VCARD','VERSION:3.0',
+ 'N:Al-Ghamdi;Mohammed;;;',
+ 'FN:Mohammed Al-Ghamdi',
+ 'TITLE:HR Specialist',
+ 'TEL;TYPE=CELL:+966505780219',
+ 'EMAIL:M.alghamdi@namttech.com',
+ 'URL:https://www.linkedin.com/in/mohammed-alghamdi-a69250379/',
+ 'ADR;TYPE=WORK:;;Jeddah;;;Saudi Arabia',
+ 'END:VCARD'
+ ].join('\r\n');
+ const blob = new Blob([vcard],{type:'text/vcard;charset=utf-8'});
+ const url = URL.createObjectURL(blob);
+ const a = document.createElement('a'); a.href=url; a.download='Mohammed-Al-Ghamdi.vcf'; a.click();
+ URL.revokeObjectURL(url);
+}
+</script>
+</body>
+</html>
